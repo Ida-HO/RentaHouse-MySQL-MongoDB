@@ -1,0 +1,32 @@
+[
+    {
+        "rut": 10639521,
+        "nombre": "MIGUEL UVAL",
+        "direccion": "SAN PABLO 7545 B/2 DPTO. 12",
+        "estado_civil": "Viudo"
+    },
+    {
+        "rut": 12610458,
+        "nombre": "MACARENA BARTLAU",
+        "direccion": "MARIA VIAL 8028",
+        "estado_civil": "Divorciado"
+    },
+    {
+        "rut": 12871924,
+        "nombre": "JESSICA VENEGAS",
+        "direccion": "GARCIA REYES Nº55C",
+        "estado_civil": "Viudo"
+    },
+    {
+        "rut": 13057574,
+        "nombre": "ALEJANDRO CORNEJO",
+        "direccion": "CIENCIAS #8442 P/BIAUT",
+        "estado_civil": "Viudo"
+    },
+    {
+        "rut": 14526736,
+        "nombre": "ROSA VALENZUELA",
+        "direccion": "GENARO PRIETO 910 P/EL TRANQUE",
+        "estado_civil": "Viudo"
+    }
+]

@@ -1,0 +1,18 @@
+RENTAHOUSE-MYSQL-MONGODB/
+│
+├── mongodb
+│   ├── 01_importacion_json.js
+│   ├── 02_consultas_json.js
+│   ├── clientes.json
+│   ├── empleados.json
+│   ├── propiedades.json
+│   └── propietarios.json
+│
+├── mysql
+│   ├── 01_creacion_tablas.sql
+│   ├── 02_insert_datos.sql
+│   └── 03_consultas_negocio.sql
+│
+├── package-lock.json
+├── package.json
+└── README.md                

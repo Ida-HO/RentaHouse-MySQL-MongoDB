@@ -1,0 +1,20 @@
+[
+    {
+        "comuna": "Santiago (Centro)",
+        "direccion": "Serrano 275",
+        "propietario": "SERGIO",
+        "nro_propiedad": 1001
+    },
+    {
+        "comuna": "Providencia Local",
+        "direccion": "Luis Matte 1477",
+        "propietario": "SERGIO",
+        "nro_propiedad": 1002
+    },
+    {
+        "comuna": "Las Condes",
+        "direccion": "Vicuña Mackenna 945",
+        "propietario": "CLAUDIA",
+        "nro_propiedad": 1003
+    }
+]

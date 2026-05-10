@@ -1,0 +1,20 @@
+[
+    {
+        "rut": 11649964,
+        "nombre": "MARTA GALVEZ",
+        "sueldo": 1515239,
+        "categoria": "Ejecutivo de Arriendo"
+    },
+    {
+        "rut": 12113369,
+        "nombre": "NANCY ROMERO",
+        "sueldo": 2710153,
+        "categoria": "Ejecutivo de Arriendo"
+    },
+    {
+        "rut": 12456905,
+        "nombre": "JORGE CANALES",
+        "sueldo": 2945675,
+        "categoria": "Ejecutivo de Arriendo"
+    }
+]
